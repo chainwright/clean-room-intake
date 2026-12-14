@@ -251,7 +251,7 @@ class Incomplete(unittest.TestCase):
 
 
 class BankBypass(unittest.TestCase):
-    """Round-6 judge: spaced digits + a model that reports no bank fields must still hold."""
+    """Review round 6: spaced digits + a model that reports no bank fields must still hold."""
     def test_spaced_routing_and_empty_model_fields_hold(self):
         txt = "Granite Peak Refrigerants INVOICE GPR-5561 TOTAL $1,236.00 Pay by ACH: routing 0000 98765, account ending 9013"
         f = web.flags.check({"vendor": "Granite Peak Refrigerants", "invoice_no": "GPR-5561", "total": 1236.0,
@@ -287,7 +287,7 @@ class Visitors(unittest.TestCase):
 
 
 class AccountInText(unittest.TestCase):
-    """Round-7 judge: same routing, new account, model leaves the account out -> must hold."""
+    """Review round 7: same routing, new account, model leaves the account out -> must hold."""
     def test_new_account_in_text_same_routing_holds(self):
         txt = "Granite Peak Refrigerants INVOICE GPR-5561 TOTAL $1,236.00 routing 000067890 account ****5555"
         f = web.flags.check({"vendor": "Granite Peak Refrigerants", "invoice_no": "GPR-5561", "total": 1236.0,

@@ -9,10 +9,10 @@ destroyed afterwards. The clerk gets clean fields and a plain-text copy. The con
 file tried to do and what stopped it, plus the check that pays for itself: **the bank details on this invoice differ
 from the vendor's last one.**
 
-> Demo: https://149-248-46-73.sslip.io (Vultr Cloud Compute, Seattle; Caddy + Let's Encrypt in front) · Video: https://youtu.be/8dP19NpG-JI · Track 1, Blast Radius Zero
+> Video: https://youtu.be/8dP19NpG-JI · Hosted demo: Vultr Cloud Compute, Seattle (Caddy + Let's Encrypt in front); currently paused, available on request, or run it locally (below)
 
-## For judges: 60 seconds
-1. Open https://149-248-46-73.sslip.io. No login, nothing to upload: the sample inbox is on the page.
+## Try it in 60 seconds
+1. Open the demo (hosted or local). No login, nothing to upload: the sample inbox is on the page.
 2. Click **Granite Peak**: a clean invoice with a new bank account from a look-alike sender → **HOLD · CALL VENDOR**.
 3. Click **Wasatch (test, HTML)**: our own harmless test file tries to reach two real addresses while it's open →
    both fail inside the room, both answer from the same server outside it → held for a person.

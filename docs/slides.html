@@ -30,7 +30,7 @@ table{border-collapse:collapse;font-size:22px;width:100%}td{padding:10px 14px;bo
 <p>Every file is opened in a throwaway room on Vultr. Only the text comes back. The room is destroyed. A receipt stays.</p>
 <div class="foot">149-248-46-73.sslip.io</div></section>
 
-<section class="dark"><div class="k">How it works · Track 1, pattern A</div>
+<section class="dark"><div class="k">How it works · pattern A</div>
 <table><tr><td>1 · write</td><td>Vultr Serverless Inference writes the extraction step for this kind of file</td></tr>
 <tr><td>2 · run</td><td>a fresh gVisor container on the Vultr VM runs it: no network, no secrets, read-only, capped</td></tr>
 <tr><td>3 · retry</td><td>error inside the room → back to the model, up to 2 more tries</td></tr>

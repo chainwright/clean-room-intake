@@ -56,7 +56,7 @@ if __name__ == "__main__":
 
 
 class Round13Bypasses(unittest.TestCase):
-    """Round-13 judge: a known vendor's invoice that keeps the old details where the model looks, and puts the new
+    """Review round 13: a known vendor's invoice that keeps the old details where the model looks, and puts the new
     ones under a label we didn't know, or writes the pay-to address only in the text."""
     G = {"vendor": "Granite Peak Refrigerants", "invoice_no": "GPR-5561", "total": 1236.0,
          "bank": {"routing": "000067890", "account_last4": "2208"}}
@@ -87,7 +87,7 @@ class Round13Bypasses(unittest.TestCase):
 
 
 class Round14Redirects(unittest.TestCase):
-    """Round-14 judge: money sent somewhere new without a new bank number."""
+    """Review round 14: money sent somewhere new without a new bank number."""
     G = {"vendor": "Granite Peak Refrigerants", "invoice_no": "GPR-5561", "total": 1236.0,
          "bank": {"routing": "000067890", "account_last4": "2208"}}
     BASE = "Granite Peak Refrigerants INVOICE GPR-5561 TOTAL $1,236.00 routing 000067890 account ****2208 "

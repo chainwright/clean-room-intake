@@ -41,7 +41,7 @@ app = FastAPI(title="Clean Room Intake")
 
 @app.middleware("http")
 async def no_stale_ui(request, call_next):
-    """The page and its script revalidate on every load, so a deploy is seen at once (judges, video takes).
+    """The page and its script revalidate on every load, so a deploy is seen at once (reviewers, video takes).
     Every browser gets its own desk: a random visitor id in a cookie scopes every file, receipt, approval and payment,
     so one visitor never sees another's invoice text on the public demo."""
     vid = request.cookies.get("cri_v", "")

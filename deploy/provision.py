@@ -1,4 +1,4 @@
-"""Create the Vultr side once the hackathon credit is on the account. Idempotent: finds what already exists by label.
+"""Create the Vultr side once credit is on the account. Idempotent: finds what already exists by label.
 
     VULTR_API_KEY=... python3 deploy/provision.py plan       # show regions/plans/os it would use, change nothing
     VULTR_API_KEY=... python3 deploy/provision.py up         # ssh key + VM (cloud-init) + Serverless Inference

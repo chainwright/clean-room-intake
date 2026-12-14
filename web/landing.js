@@ -110,7 +110,7 @@ bag.addEventListener("pointermove", (e) => {
 });
 addEventListener("pointerup", () => { if (y0 != null) { y0 = null; bag.style.transform = ""; } });
 document.fonts.ready.then(() => document.body.classList.add("fonts"));
-// start only when the fonts, the photos and the peel clip are all here (a cold judge on a slow link sees a still
+// start only when the fonts, the photos and the peel clip are all here (a first-time visitor on a slow link sees a still
 // poster that fades in, never a bag popping in halfway through the story)
 // a light poster (the sealed bag on the counter) shows at once; the counter alone replaces it when the layers are in
 const fullCounter = new Image(); fullCounter.src = $("counter").dataset.full;
